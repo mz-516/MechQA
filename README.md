@@ -118,4 +118,4 @@ This repository is distributed under the terms of the MIT License. See the `LICE
 
 ## Contact
 
-For questions or collaboration inquiries, please contact the us.
+For questions or collaboration inquiries, please contact us.
