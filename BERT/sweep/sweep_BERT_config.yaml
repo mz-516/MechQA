@@ -1,0 +1,19 @@
+program: sweep_BERT.py 
+name: bert-mechqa-sweep-bayes-EM 
+project: BERT-sweep
+
+method: bayes            # Search strategy: bayes, random, grid
+metric:
+  name: exact_match              
+  goal: maximize        
+parameters:
+  learning_rate:
+    distribution: log_uniform_values
+    min: 2.0e-5
+    max: 5.0e-5
+  num_train_epochs:
+    values: [2, 3, 4]
+  batch_size:
+    values: [8, 16, 32, 64]
+  max_length:
+    values: [256, 384, 512]
