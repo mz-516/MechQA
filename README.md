@@ -13,10 +13,7 @@ We apply MechQA to the fine-tuning of two representative transformer models: an 
 The final MechQA dataset is publicly available on the [HuggingFace Hub](https://huggingface.co/datasets/mz516/MechQA-dataset).
 
 
-
-* * *
-
-## Dataset Construction (dataset_builder)
+## Dataset Establishment
 
 The MechQA dataset was generated using the scripts located in `dataset_builder/`:
 
@@ -110,11 +107,6 @@ To evaluate a fine-tuned LLaMA model:
 cd LLaMA
 accelerate launch eval_LLaMA.py
 ```
-
-
-
-
-
 
 
 
