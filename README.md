@@ -2,7 +2,7 @@
 
 This repository accompanies the paper:
 
-**“Automatic Generation of a Mechanical Properties Question-Answering Dataset for Language Model Benchmarking: A Comparative Study of BERT and LLaMA Models”**\
+**“Automatic Generation of a Mechanical Properties Question-Answering Dataset for Language Model Benchmarking: A Comparative Study of BERT, XLNet and LLaMA Models”**\
 By M. Zhang & J. M. Cole
 
 The study introduces **MechQA**, an automatically generated dataset of 202,068 pairs of questions and answers about mechanical properties that have been automatically distilled from 125,967 articles and structured [dataset](https://www.nature.com/articles/s41597-024-03979-6).\
@@ -73,6 +73,25 @@ To evaluate a trained model:
 ```bash
 cd BERT
 accelerate launch eval_BERT.py
+```
+
+
+## XLNet: Extractive Question-Answering
+
+### Fine-tuning on MechQA
+XLNet fine-tuning is implemented in `XLNet/XLNet_mechQA_A.py`, which uses the same hyperparameters as BERT for consistency. A baseline implementation on SQuAD is available in `XLNet_squad_A.py`.
+
+```bash
+cd XLNet
+python XLNet_mechQA_A.py
+```
+
+### Evaluation
+Evaluation is performed using `XLNet/XLNet_evaluate_MechQA.py`, which computes metrics on the MechQA validation set. A SQuAD evaluation script `XLNet_evaluate_SQuAD.py` is also provided.
+
+```bash
+cd XLNet
+python XLNet_evaluate_MechQA.py
 ```
 
 
