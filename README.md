@@ -129,12 +129,6 @@ accelerate launch eval_LLaMA.py
 
 
 
-## License
-
-This repository is distributed under the terms of the MIT License. See the `LICENSE` file for details.
-
-
-
 ## Contact
 
 For questions or collaboration inquiries, please contact us.
