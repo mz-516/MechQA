@@ -138,3 +138,14 @@ This repository is distributed under the terms of the MIT License. See the `LICE
 ## Contact
 
 For questions or collaboration inquiries, please contact us.
+
+
+
+## Acknowledgement
+
+J.M.C. is grateful for funding from the EPSRC-funded AI Hub, AIchemy (grant references EP/Y028775/1 and EP/Y028759/1). 
+M.Z. is thankful to the China Scholarship Council
+for supporting her Ph.D. scholarship. 
+The authors are indebted to the Argonne Leadership Computing Facility, a U.S. Department of Energy (DOE) Office of Science user facility at Argonne National Laboratory, and is based on research supported by the U.S. DOE Office of Science-Advanced Scientific Computing Research Program, under Contract
+No. DE-AC02-06CH11357. 
+The authors also thank Dingyun Huang and Pankaj Kumar from the Molecular Engineering Group for their technical assistance.
